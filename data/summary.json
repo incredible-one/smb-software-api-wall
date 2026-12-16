@@ -1,0 +1,146 @@
+{
+  "snapshot_date": "2026-12-16",
+  "total_tools": 250,
+  "verified_source_urls": 1110,
+  "has_public_api": {
+    "Yes": 196,
+    "Partner / Approved-only": 37,
+    "No": 16,
+    "Not publicly disclosed": 1
+  },
+  "api_access_tier": {
+    "All plans (incl. Starter)": 89,
+    "Not publicly disclosed": 43,
+    "Partner approval required": 37,
+    "Mid / Pro tier": 23,
+    "Paid add-on / Extra fee": 21,
+    "Enterprise / Top tier only": 21,
+    "No public API": 16
+  },
+  "self_serve_api_keys_or_oauth": {
+    "Yes": 145,
+    "Approval required": 76,
+    "No": 17,
+    "Not publicly disclosed": 12
+  },
+  "supports_webhooks": {
+    "Yes": 142,
+    "Not publicly disclosed": 47,
+    "No": 43,
+    "Enterprise / Paid add-on": 18
+  },
+  "api_write_support": {
+    "Read & Write": 215,
+    "No public API": 16,
+    "Not publicly disclosed": 12,
+    "Read-only": 7
+  },
+  "has_official_mcp_or_ai_agent_connector": {
+    "No / Not publicly disclosed": 158,
+    "Yes": 92
+  },
+  "by_industry": {
+    "Accounting & Bookkeeping": {
+      "n": 25,
+      "public_api_yes": 22,
+      "partner_or_no_api": 3,
+      "all_plans_api": 11,
+      "self_serve_keys": 18,
+      "webhooks_yes": 11,
+      "official_mcp": 9
+    },
+    "Construction & Field Service": {
+      "n": 25,
+      "public_api_yes": 20,
+      "partner_or_no_api": 4,
+      "all_plans_api": 5,
+      "self_serve_keys": 14,
+      "webhooks_yes": 13,
+      "official_mcp": 5
+    },
+    "E-commerce, Wholesale & POS": {
+      "n": 25,
+      "public_api_yes": 24,
+      "partner_or_no_api": 1,
+      "all_plans_api": 18,
+      "self_serve_keys": 23,
+      "webhooks_yes": 20,
+      "official_mcp": 12
+    },
+    "Freight, Logistics & WMS": {
+      "n": 25,
+      "public_api_yes": 21,
+      "partner_or_no_api": 4,
+      "all_plans_api": 9,
+      "self_serve_keys": 15,
+      "webhooks_yes": 16,
+      "official_mcp": 11
+    },
+    "Healthcare & Dental Clinics": {
+      "n": 25,
+      "public_api_yes": 18,
+      "partner_or_no_api": 7,
+      "all_plans_api": 7,
+      "self_serve_keys": 9,
+      "webhooks_yes": 7,
+      "official_mcp": 2
+    },
+    "Hospitality, Restaurants & Salons": {
+      "n": 25,
+      "public_api_yes": 11,
+      "partner_or_no_api": 14,
+      "all_plans_api": 1,
+      "self_serve_keys": 5,
+      "webhooks_yes": 13,
+      "official_mcp": 2
+    },
+    "Legal Practice Management": {
+      "n": 25,
+      "public_api_yes": 19,
+      "partner_or_no_api": 6,
+      "all_plans_api": 0,
+      "self_serve_keys": 7,
+      "webhooks_yes": 5,
+      "official_mcp": 5
+    },
+    "Property Management & Real Estate": {
+      "n": 25,
+      "public_api_yes": 14,
+      "partner_or_no_api": 11,
+      "all_plans_api": 7,
+      "self_serve_keys": 11,
+      "webhooks_yes": 15,
+      "official_mcp": 9
+    },
+    "Recruiting, Staffing & HR": {
+      "n": 25,
+      "public_api_yes": 22,
+      "partner_or_no_api": 3,
+      "all_plans_api": 12,
+      "self_serve_keys": 18,
+      "webhooks_yes": 21,
+      "official_mcp": 14
+    },
+    "SMB CRM, ERP & Operations": {
+      "n": 25,
+      "public_api_yes": 25,
+      "partner_or_no_api": 0,
+      "all_plans_api": 19,
+      "self_serve_keys": 25,
+      "webhooks_yes": 21,
+      "official_mcp": 23
+    }
+  },
+  "unique_verified_urls": 1106,
+  "paid_api_min_usd_stats": {
+    "n": 82,
+    "min": 5,
+    "median": 53.85,
+    "mean": 143.8,
+    "max": 1250
+  },
+  "all_plans_and_mcp_overlap": 59,
+  "rows_without_urls": [
+    "Jobber"
+  ]
+}
