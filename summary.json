@@ -1,0 +1,121 @@
+{
+  "snapshot_date": "2026-12-16",
+  "total_tools": 100,
+  "total_industries": 10,
+  "total_unique_verified_primary_urls": 533,
+  "has_public_api": {
+    "Yes": 83,
+    "Partner / Approved-only": 12,
+    "No": 4,
+    "Not publicly disclosed": 1
+  },
+  "api_access_tier": {
+    "All plans (incl. Starter)": 34,
+    "Not publicly disclosed": 21,
+    "Partner approval required": 12,
+    "Paid add-on / Extra fee": 11,
+    "Mid / Pro tier": 9,
+    "Enterprise / Top tier only": 9,
+    "No public API": 4
+  },
+  "self_serve_api_keys_or_oauth": {
+    "Yes": 63,
+    "Approval required": 23,
+    "Not publicly disclosed": 9,
+    "No": 5
+  },
+  "supports_webhooks": {
+    "Yes": 61,
+    "Not publicly disclosed": 22,
+    "Enterprise / Paid add-on": 9,
+    "No": 8
+  },
+  "api_write_support": {
+    "Read & Write": 90,
+    "Not publicly disclosed": 6,
+    "No public API": 4
+  },
+  "has_official_mcp_or_ai_agent_connector": {
+    "No / Not publicly disclosed": 53,
+    "Yes": 47
+  },
+  "min_monthly_usd_published_paid_api": {
+    "n_paid": 31,
+    "n_free_0": 12,
+    "median_paid_usd": 58,
+    "mean_paid_usd": 136.07,
+    "max_usd": 595
+  },
+  "by_industry": {
+    "Accounting & Bookkeeping": {
+      "n": 10,
+      "all_plans_api": 5,
+      "gated_or_no_api": 4,
+      "self_serve_keys": 7,
+      "official_mcp": 6
+    },
+    "Construction & Field Service": {
+      "n": 10,
+      "all_plans_api": 1,
+      "gated_or_no_api": 3,
+      "self_serve_keys": 5,
+      "official_mcp": 3
+    },
+    "E-commerce, Wholesale & POS": {
+      "n": 10,
+      "all_plans_api": 7,
+      "gated_or_no_api": 1,
+      "self_serve_keys": 9,
+      "official_mcp": 6
+    },
+    "Freight, Logistics & WMS": {
+      "n": 10,
+      "all_plans_api": 3,
+      "gated_or_no_api": 6,
+      "self_serve_keys": 7,
+      "official_mcp": 4
+    },
+    "Healthcare & Dental Clinics": {
+      "n": 10,
+      "all_plans_api": 1,
+      "gated_or_no_api": 6,
+      "self_serve_keys": 4,
+      "official_mcp": 1
+    },
+    "Hospitality, Restaurants & Salons": {
+      "n": 10,
+      "all_plans_api": 1,
+      "gated_or_no_api": 8,
+      "self_serve_keys": 4,
+      "official_mcp": 2
+    },
+    "Legal Practice Management": {
+      "n": 10,
+      "all_plans_api": 0,
+      "gated_or_no_api": 7,
+      "self_serve_keys": 2,
+      "official_mcp": 2
+    },
+    "Property Management & Real Estate": {
+      "n": 10,
+      "all_plans_api": 3,
+      "gated_or_no_api": 5,
+      "self_serve_keys": 6,
+      "official_mcp": 5
+    },
+    "Recruiting, Staffing & HR": {
+      "n": 10,
+      "all_plans_api": 6,
+      "gated_or_no_api": 2,
+      "self_serve_keys": 9,
+      "official_mcp": 8
+    },
+    "SMB CRM, ERP & Operations": {
+      "n": 10,
+      "all_plans_api": 7,
+      "gated_or_no_api": 3,
+      "self_serve_keys": 10,
+      "official_mcp": 10
+    }
+  }
+}
